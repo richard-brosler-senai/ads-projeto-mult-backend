@@ -1,0 +1,470 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "Projeto Multi",
+    "collectionId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+    "dateExported": "2026-11-30T20:46:15.611Z",
+    "version": "1.4",
+    "folders": [
+        {
+            "_id": "0e9cb1f4-8ab5-4d0b-9da9-964a8665cc60",
+            "name": "Categorias",
+            "containerId": "",
+            "created": "2026-11-10T00:50:42.440Z",
+            "sortNum": 10000,
+            "settings": {
+                "auth": {
+                    "type": "bearer",
+                    "bearer": "{{token}}"
+                }
+            }
+        },
+        {
+            "_id": "8b596f49-6bd5-45c2-b1f3-d3810218fe3e",
+            "name": "Lançamentos",
+            "containerId": "",
+            "created": "2026-11-17T00:21:20.669Z",
+            "sortNum": 20000,
+            "settings": {
+                "auth": {
+                    "type": "bearer",
+                    "bearer": "{{token}}"
+                }
+            }
+        },
+        {
+            "_id": "72f4c057-61c8-409f-b4f4-b1a2c7631f53",
+            "name": "Login",
+            "containerId": "",
+            "created": "2026-11-22T18:57:42.158Z",
+            "sortNum": 30000
+        },
+        {
+            "_id": "3573dfff-9afb-4b1c-9596-bf8f8d5d4803",
+            "name": "Usuários",
+            "containerId": "",
+            "created": "2026-11-30T15:19:53.349Z",
+            "sortNum": 40000,
+            "settings": {
+                "auth": {
+                    "type": "bearer",
+                    "bearer": "{{token}}"
+                }
+            }
+        },
+        {
+            "_id": "853b16bf-177d-47c0-9819-cd8678e68190",
+            "name": "Dashboard",
+            "containerId": "",
+            "created": "2026-11-30T17:30:35.878Z",
+            "sortNum": 50000,
+            "settings": {
+                "auth": {
+                    "type": "bearer",
+                    "bearer": "{{token}}"
+                }
+            }
+        }
+    ],
+    "requests": [
+        {
+            "_id": "169a0768-9e64-49e3-bc17-d90ba6366624",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "0e9cb1f4-8ab5-4d0b-9da9-964a8665cc60",
+            "name": "Listar Categorias",
+            "url": "{{url_path}}/categorias",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2026-11-10T00:51:08.306Z",
+            "modified": "2026-11-10T00:51:08.306Z",
+            "headers": []
+        },
+        {
+            "_id": "20c08c03-3668-40d8-b973-58e698ee29c6",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "0e9cb1f4-8ab5-4d0b-9da9-964a8665cc60",
+            "name": "Consultar Categoria",
+            "url": "{{url_path}}/categorias/1",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-11-10T01:16:37.388Z",
+            "modified": "2026-11-10T01:16:37.388Z",
+            "headers": []
+        },
+        {
+            "_id": "55dfd9d1-e659-4841-bdae-be58089d1240",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "0e9cb1f4-8ab5-4d0b-9da9-964a8665cc60",
+            "name": "Criar Categoria",
+            "url": "{{url_path}}/categorias",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2026-11-10T01:17:03.275Z",
+            "modified": "2026-11-10T01:17:03.275Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"descricao\": \"Energia\",",
+                    "  \"tipo\": \"DESPESA\",",
+                    "  \"ativa\": true",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "0c3186bf-5c92-4004-826c-fb7537a7af61",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "0e9cb1f4-8ab5-4d0b-9da9-964a8665cc60",
+            "name": "Alterar Categoria",
+            "url": "{{url_path}}/categorias/4",
+            "method": "PUT",
+            "sortNum": 40000,
+            "created": "2026-11-10T01:20:27.587Z",
+            "modified": "2026-11-10T01:20:27.587Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"descricao\": \"Energia\",",
+                    "  \"tipo\": \"DESPESA\",",
+                    "  \"ativa\": true",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "989b6198-d4fc-48c0-a811-8962c56833bf",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "0e9cb1f4-8ab5-4d0b-9da9-964a8665cc60",
+            "name": "Apagar Categoria",
+            "url": "{{url_path}}/categorias/4",
+            "method": "DELETE",
+            "sortNum": 50000,
+            "created": "2026-11-10T01:22:11.401Z",
+            "modified": "2026-11-10T01:22:11.401Z",
+            "headers": []
+        },
+        {
+            "_id": "082de0be-28ad-498a-8553-52bec93b8380",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "8b596f49-6bd5-45c2-b1f3-d3810218fe3e",
+            "name": "Listar Lançamentos",
+            "url": "{{url_path}}/lancamentos",
+            "method": "GET",
+            "sortNum": 60000,
+            "created": "2026-11-17T00:39:47.983Z",
+            "modified": "2026-11-17T00:39:47.983Z",
+            "headers": []
+        },
+        {
+            "_id": "7a5e169b-b5c9-4b75-aab0-3075b99a4fac",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "8b596f49-6bd5-45c2-b1f3-d3810218fe3e",
+            "name": "Criar Lançamento",
+            "url": "{{url_path}}/lancamentos",
+            "method": "POST",
+            "sortNum": 70000,
+            "created": "2026-11-17T00:40:52.839Z",
+            "modified": "2026-11-17T00:40:52.839Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"descricao\": \"Compra de IPhone\",",
+                    "  \"valor\": -9680.00,",
+                    "  \"dataLancamento\": \"2026-11-16\",",
+                    "  \"observacao\": \"sem obs\",",
+                    "  \"categoriaId\": 1",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "e6057e3c-ce4a-4a58-ac6c-8b8037a46159",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "8b596f49-6bd5-45c2-b1f3-d3810218fe3e",
+            "name": "Consultar Lançamento",
+            "url": "{{url_path}}/lancamentos/1",
+            "method": "GET",
+            "sortNum": 80000,
+            "created": "2026-11-17T01:15:45.854Z",
+            "modified": "2026-11-17T01:15:45.854Z",
+            "headers": []
+        },
+        {
+            "_id": "51c69730-1727-46b3-942f-dcfb85573f8c",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "8b596f49-6bd5-45c2-b1f3-d3810218fe3e",
+            "name": "Alterar Lançamento",
+            "url": "{{url_path}}/lancamentos/1",
+            "method": "PUT",
+            "sortNum": 90000,
+            "created": "2026-11-17T01:23:40.156Z",
+            "modified": "2026-11-17T01:23:40.156Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"descricao\": \"Compra de IPhone - Alterado\",",
+                    "  \"valor\": 9680.00,",
+                    "  \"dataLancamento\": \"2026-11-16\",",
+                    "  \"observacao\": \"sem obs\",",
+                    "  \"categoriaId\": 1",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "6557ca5f-45ed-402c-81e3-ccf1343dbc72",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "72f4c057-61c8-409f-b4f4-b1a2c7631f53",
+            "name": "Logar",
+            "url": "{{url_path}}/auth/login",
+            "method": "POST",
+            "sortNum": 100000,
+            "created": "2026-11-22T18:57:50.009Z",
+            "modified": "2026-11-22T18:57:50.009Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"email\": \"admin@example.com\",",
+                    "  \"senha\": \"admin\"",
+                    "}"
+                ],
+                "form": []
+            },
+            "tests": [
+                {
+                    "type": "res-code",
+                    "custom": "",
+                    "action": "equal",
+                    "value": "200"
+                },
+                {
+                    "type": "set-env-var",
+                    "custom": "json.token",
+                    "action": "setto",
+                    "value": "{{token}}"
+                }
+            ]
+        },
+        {
+            "_id": "67390d0d-8a99-44d6-9fa3-fbbcfb83df8d",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "3573dfff-9afb-4b1c-9596-bf8f8d5d4803",
+            "name": "Cadastrar Usuário",
+            "url": "{{url_path}}/usuarios",
+            "method": "POST",
+            "sortNum": 110000,
+            "created": "2026-11-30T15:20:04.205Z",
+            "modified": "2026-11-30T15:20:04.206Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\r",
+                    "    \"nome\": \"João da Silva\",\r",
+                    "    \"email\": \"joao@exemplo.com\",\r",
+                    "    \"senha\": \"Teste@123456\",\r",
+                    "    \"perfil\": \"OPERADOR\"\r",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "dccbb24d-d55b-4243-b896-28605a010efa",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "3573dfff-9afb-4b1c-9596-bf8f8d5d4803",
+            "name": "Listar Usuários",
+            "url": "{{url_path}}/usuarios",
+            "method": "GET",
+            "sortNum": 130000,
+            "created": "2026-11-30T15:21:32.472Z",
+            "modified": "2026-11-30T15:21:32.472Z",
+            "headers": []
+        },
+        {
+            "_id": "7def471f-42fc-418a-a3cd-bb7bd1d2e790",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "3573dfff-9afb-4b1c-9596-bf8f8d5d4803",
+            "name": " Buscar usuário por ID",
+            "url": "{{url_path}}/usuarios/1",
+            "method": "GET",
+            "sortNum": 140000,
+            "created": "2026-11-30T15:22:21.825Z",
+            "modified": "2026-11-30T15:22:21.825Z",
+            "headers": []
+        },
+        {
+            "_id": "fb8af202-70e3-468d-ab56-5ff9a2a72bc5",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "3573dfff-9afb-4b1c-9596-bf8f8d5d4803",
+            "name": "Alterar Usuário sem Senha",
+            "url": "{{url_path}}/usuarios/3",
+            "method": "PUT",
+            "sortNum": 150000,
+            "created": "2026-11-30T15:23:11.496Z",
+            "modified": "2026-11-30T15:23:11.496Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\r",
+                    "    \"nome\": \"João Pedro da Silva\",\r",
+                    "    \"email\": \"joao@exemplo.com\",\r",
+                    "    \"perfil\": \"OPERADOR\"\r",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "51924950-6ac2-4c71-8350-4e15aca2a0c5",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "3573dfff-9afb-4b1c-9596-bf8f8d5d4803",
+            "name": "Alterar Usuário com nova Senha",
+            "url": "{{url_path}}/usuarios/3",
+            "method": "PUT",
+            "sortNum": 160000,
+            "created": "2026-11-30T15:24:18.185Z",
+            "modified": "2026-11-30T15:24:18.185Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\r",
+                    "    \"nome\": \"João Pedro da Silva\",\r",
+                    "    \"email\": \"joao@exemplo.com\",\r",
+                    "    \"senha\": \"NovaSenha@123456\",\r",
+                    "    \"perfil\": \"OPERADOR\"\r",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "aa3d2bb1-3e06-4f74-8208-45794d9f8218",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "3573dfff-9afb-4b1c-9596-bf8f8d5d4803",
+            "name": "Desativar Usuário",
+            "url": "{{url_path}}/usuarios/3/situacao",
+            "method": "PATCH",
+            "sortNum": 170000,
+            "created": "2026-11-30T15:24:57.897Z",
+            "modified": "2026-11-30T15:24:57.897Z",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\r",
+                    "    \"ativo\": false\r",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "6c92bd21-11ce-406b-ad9b-f1c29762d118",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "3573dfff-9afb-4b1c-9596-bf8f8d5d4803",
+            "name": "Testando Login",
+            "url": "{{url_path}}/auth/login",
+            "method": "GET",
+            "sortNum": 180000,
+            "created": "2026-11-30T15:26:14.724Z",
+            "modified": "2026-11-30T15:26:14.724Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\r",
+                    "    \"email\": \"joao@exemplo.com\",\r",
+                    "    \"senha\": \"NovaSenha@123456\"\r",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "2041939e-2b52-47cc-becf-cf1014937eaa",
+            "colId": "6e652b2b-7d37-49d5-9ae9-db5a69409ed1",
+            "containerId": "853b16bf-177d-47c0-9819-cd8678e68190",
+            "name": "Consultar",
+            "url": "{{url_path}}/dashboard?ano=2026&mes=11",
+            "method": "GET",
+            "sortNum": 190000,
+            "created": "2026-11-30T17:30:56.870Z",
+            "modified": "2026-11-30T17:30:56.870Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "ano",
+                    "value": "2026",
+                    "isPath": false
+                },
+                {
+                    "name": "mes",
+                    "value": "11",
+                    "isPath": false
+                }
+            ]
+        }
+    ],
+    "ref": "nacbC5CWDJ9zDY_nNAzXg-7IJQ1_lsi-uhcwktX13ijKvdj0OUAop8dql0vVqcgOgBgnud-CdOY9NRaHO1cqwA"
+}
